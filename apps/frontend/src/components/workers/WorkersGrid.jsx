@@ -88,15 +88,15 @@ export default function WorkersGrid() {
             <div className="grid grid-cols-2 gap-2 text-xs text-gray-500">
               <div>
                 <span>Last heartbeat</span>
-                <p className="text-gray-700 font-medium">{timeAgo(worker.last_heartbeat)}</p>
+                <p className="text-gray-700 font-medium">{timeAgo(worker.lastHeartbeat)}</p>
               </div>
               <div>
                 <span>Jobs processed</span>
-                <p className="text-gray-700 font-medium">{worker.jobs_processed}</p>
+                <p className="text-gray-700 font-medium">{worker.jobsProcessed}</p>
               </div>
               <div className="col-span-2">
                 <span>Current job</span>
-                <p className="text-gray-700 font-mono truncate">{worker.current_job || 'Idle'}</p>
+                <p className="text-gray-700 font-mono truncate">{worker.currentJob || 'Idle'}</p>
               </div>
             </div>
           </CardContent>

@@ -53,7 +53,6 @@ services:
     build:
       context: .
       dockerfile: apps/worker/Dockerfile
-    container_name: taskwave-worker
     environment:
       NODE_ENV: production
       DATABASE_URL: postgres://taskwave:taskwave_secret@postgres:5432/taskwave
